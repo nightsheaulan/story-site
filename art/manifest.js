@@ -3,15 +3,19 @@
 window.storyArt = {
   hero: { src: "", alt: "作品主視覺插畫" },
   world: { src: "", alt: "世界觀代表性場景" },
-  landrina: { src: "./art/landrina.png", alt: "蘭德琳娜・羅斯維爾的全身立繪，黑色長髮、單片眼鏡、黑紅披風與佩劍" },
+  landrina: {
+    src: "./art/landrina-portrait.jpg",
+    alt: "蘭德琳娜・羅斯維爾的半身肖像，留著黑色長髮，戴著單片眼鏡，胸前繫著紅色蝴蝶結",
+    shape: "circle",
+  },
   lumiere: {
-    src: "./art/lumiere-sketch.png",
-    alt: "露米埃爾・希爾維斯特，白髮藍眼，穿著飾有金色星形的藍白洋裝",
-    caption: "設計草圖",
+    src: "./art/lumiere-portrait.jpg",
+    alt: "露米埃爾・希爾維斯特的半身肖像，白髮藍眼，戴著白花髮飾，胸前有金色星星",
+    shape: "circle",
   },
   sylphisia: {
-    src: "./art/sylphisia-sketch.png",
-    alt: "瑟爾菲希雅，白髮與紅藍異色瞳，穿著深色上衣、白色短褲與紅襯長衣",
-    caption: "設計草圖",
+    src: "./art/sylphisia-portrait.jpg",
+    alt: "瑟爾菲希雅的半身肖像，白髮間有一對黑角，雙眼一紅一藍，深紅色的右手抬在臉旁",
+    shape: "circle",
   },
 };

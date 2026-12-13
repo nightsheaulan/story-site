@@ -18,6 +18,7 @@ function loadArt(figure, entry) {
   image.addEventListener("load", () => {
     figure.replaceChildren(image);
     figure.classList.add("has-art");
+    if (entry.shape === "circle") figure.classList.add("portrait-circle");
     if (entry.caption) {
       const caption = document.createElement("figcaption");
       caption.textContent = entry.caption;
@@ -80,7 +81,7 @@ for (const [index, character] of content.characters.entries()) {
   panel.innerHTML = `
     <figure class="art portrait">
       <div class="portrait-frame" aria-hidden="true"><span>✦</span></div>
-      <figcaption><span>角色立繪</span><small>還在做</small></figcaption>
+      <figcaption><span>角色圖片</span><small>還在做</small></figcaption>
     </figure>
     <div class="character-copy">
       <p class="character-subtitle"></p>
